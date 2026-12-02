@@ -13,6 +13,10 @@ reviews:
   profile: "chill"
   request_changes_workflow: true
   high_level_summary: true
+  # Keep the summary out of the PR description so CodeRabbit never rewrites
+  # author-written descriptions. It still appears, unchanged, in the
+  # walkthrough comment.
+  high_level_summary_in_walkthrough: true
   high_level_summary_instructions: >-
     Summarize changes in terms of which areas are affected (API surface,
     controllers, database, auth, deployment, CI, tests, documentation),
