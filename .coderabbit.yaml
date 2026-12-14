@@ -541,6 +541,10 @@ reviews:
           Flag logging that may expose passwords, tokens, API keys,
           PII (email, SSN, credit card), session IDs, internal
           hostnames, or customer data.
+
+          Do not flag clearly synthetic personal data from test fixtures
+          when logged by test code. Real personal data and all other
+          sensitive data listed above must still be flagged in tests.
         mode: "error"
 
       - name: "ai-attribution"
